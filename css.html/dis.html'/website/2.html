@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #f9f9f9;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo .box {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgb(214, 205, 33);
+    margin-right: 8px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.icons {
+    display: flex;
+    gap: 20px;
+    color: #555;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+        .ico {
+            width: 100%;
+            height: 500px;
+            background-image: url('http://templates.thememodern.com/architect/images/Project/5.jpg');
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            animation: box 10s linear infinite alternate;
+        }
+
+        .tex {
+           color: rgb(12, 1, 1);
+           font-size: 20px;
+        }
+
+        @keyframes box {
+
+            0% {
+                background-image: url('https://preview.redd.it/please-share-your-plant-room-pics-v0-x8sgnvipyl1c1.jpeg?width=4032&format=pjpg&auto=webp&s=0017eb723b7efef7ee9566b04bab451e61ae8f2e');
+            }
+
+            20% {
+                background-image: url('https://media.istockphoto.com/id/1487766414/photo/bright-living-room-interior-design-with-windows-and-beige-walls-is-furnished-with-modern-sofa.jpg?s=612x612&w=0&k=20&c=llMugcVyc_JRcGv_Ikdt30WgSyqB3bwUXzORniygD6A=');
+            }
+
+            50% {
+                background-image: url('https://media.gettyimages.com/id/1490571644/photo/digitally-generated-image-of-a-living-room-with-a-wooden-floor.jpg?s=612x612&w=0&k=20&c=Vl5aLRtx0lYnECP2082jZz_uH8xoO8EZYEQ0XLiyf5c=');
+            }
+
+            100% {
+                background-image: url('https://www.thespruce.com/thmb/osmfz1kWqKiOI1c6S9cnEZwuAc4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/ERINLITTLE-21200-f71ef60ab0c542de9b71a3c0ad21be05-918656d732544d87af5c2f756246cf99-9a57c89995f4430e8186ac0a1cff38c6-6e397f42b2564fee905869ac7e30659b.jpg');
+            }
+
+
+            }
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+.text h2 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.text h2 span {
+    background: #f4b400;
+    padding: 2px 6px;
+}
+
+.text p {
+    margin-top: 10px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+  .cards {
+    display: flex;
+    width: 100%;
+    height: 500px;
+}
+
+.card {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.card::before {
+    content: "";
+    position: absolute;
+    background: rgba(255, 255, 255, 0.6);
+}
+.overlay {
+    position: relative;
+    text-align: center;
+    padding: 80px 30px;
+    }
+
+.overlay h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.overlay p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 12px 25px;
+    background: #f4b400;
+    border: none;
+    font-weight: bold;
+}
+    </style> 
+</head>
+
+<body>
+<div class="navbar">
+    <div class="logo">
+        <div class="box"></div>
+        <span>ARC</span>
+    </div>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">PROJECTS</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">BLOG</a></li>
+            <li><a href="#">PAGES</a></li>
+            <li><a href="#">SHOP</a></li>
+            <li><a href="#">CONTACT US</a></li>
+        </ul>
+    </nav>
+
+    <div class="icons">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+</div>
+
+
+    
+    <div class="ico">
+        <div class="tex">
+        <h2>bedroom interior</h2>
+        <h1>DESIGN AWARDS</h1>
+        </div>
+    </div>
+
+
+
+    <section class="container">
+    <div class="row">
+        <div class="text">
+            <h2><span>RESIDENTIAL</span> DESIGN</h2>
+            <p>Quisque pulvinar libero dolor, quis bibendum eros euismod sit amet. Proin dapibus id diam at.</p>
+        </div>
+
+        <div class="image">
+            <img src="https://ansainteriors.com/wp-content/uploads/2022/03/luxury-residential-design.jpg" alt="">
+        </div>
+
+        <div class="image">
+            <img src="https://www.nobroker.in/blog/wp-content/uploads/2025/01/Design-a-Spiral-Staircase-for-Homes-and-Buildings.webp" alt="">
+        </div>
+
+        <div class="text">
+            <h2><span>HOSPITAL</span> DESIGN</h2>
+            <p>Quisque pulvinar libero dolor, quis bibendum eros euismod sit amet. Proin dapibus id diam at.</p>
+        </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row">
+        <div class="text">
+            <h2><span>ECOMMERCIAL</span> DESIGN</h2>
+            <p>Quisque pulvinar libero dolor, quis bibendum eros euismod sit amet. Proin dapibus id diam at.</p>
+        </div>
+
+        <div class="image">
+            <img src="https://hotelmetdiner.nl/wp-content/uploads/2021/11/Carlton-President-Hotel-Utrecht-hotel-met-diner-arrangement-restaurant.jpeg" alt="">
+        </div>
+
+        <div class="image">
+            <img src="https://t3.ftcdn.net/jpg/08/01/79/10/360_F_801791091_mY9hyoKjMxbZ2Eg5PfVjRkVCzskS3LfB.jpg" alt="">
+        </div>
+
+        <div class="text">
+            <h2><span>OFFICE</span> DESIGN</h2>
+            <p>Quisque pulvinar libero dolor, quis bibendum eros euismod sit amet. Proin dapibus id diam at.</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="cards">
+
+    <div class="card" style="background-image: url('https://media.istockphoto.com/id/1297657669/photo/small-colorful-living-room.jpg?s=612x612&w=0&k=20&c=Lu8PCCFwowYBrMUEV4J7UJm0QfjqmgKq3HwREfIViI0=');">
+        <div class="overlay">
+            <h2>EXPERT INTERIOR</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit modi similique laudantium quidem ut harum placeat dicta odit recusandae.</p>
+            <button>VIEW SERVICE</button>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://aboutwallart.com/cdn/shop/files/large-pictures-for-living-room-set-of-3-wall-art-prints-281763.jpg?v=1749589774&width=360');">
+        <div class="overlay">
+            <h2>EXPERT INTERIOR</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit modi similique laudantium quidem ut harum placeat dicta odit recusandae.</p>
+            <button>VIEW SERVICE</button>
+        </div>
+    </div>
+
+    <div class="card" style="background-image: url('https://yfdecor.com/wp-content/uploads/2024/07/choosing-indoor-plants.jpg');">
+        <div class="overlay">
+            <h2>EXPERT INTERIOR</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit modi similique laudantium quidem ut harum placeat dicta odit recusandae.</p>
+            <button>VIEW SERVICE</button>
+        </div>
+    </div>
+
+</section>
+
+
+
+</body>
+
+</html>

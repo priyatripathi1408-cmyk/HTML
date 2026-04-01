@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: rgb(31, 21, 29);
+  padding: 20px 10px;
+  color: white;
+}
+
+ul {
+  float: right;
+  list-style: none;
+  margin-top: -20px;
+}
+
+li {
+  float: left;
+  margin-right: 30px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+h1 {
+  background-color: rgb(132, 103, 190);
+  color: white;
+}

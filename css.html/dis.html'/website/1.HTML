@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: rgb(236, 234, 234);
+            color: black;
+            padding: 20px;
+
+        }
+
+        .list {
+            display: none;
+            gap: 20px;
+            list-style: none;
+        }
+        button{
+           background-color: rgb(76, 177, 76); 
+           color: whitesmoke ;
+           padding: 10px 20px;
+           border: none;
+           border-radius: 50px;
+        }
+
+        .heroSection {
+            display: flex;
+            gap: 20px;
+            flex-direction: column-reverse;
+            align-items: center;
+            text-align: center;
+            margin: 20px;
+        }
+
+        .text {}
+
+        .image img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+        }
+
+
+
+        @media only screen and (min-width:700px) {
+            .list {
+                display: flex;
+            }
+
+            .icon {
+                display: none;
+            }
+
+          
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">LOGO</div>
+        <ul class="list">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Services</li>
+        </ul>
+        <button>Get Start</button>
+        <div class="icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+    <!-- heroSection -->
+    <div class="heroSection">
+        <div class="text">
+           <h1>Master New Skills<span> Online Anytime,</span> Anywhere
+</h1>
+<p>oin over 50,000+ students learning from world-class mentors. Transform your career with industry-leading courses.</p>
+        </div>
+    </div>
+</body>
+
+</html>
